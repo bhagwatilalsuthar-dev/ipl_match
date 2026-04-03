@@ -49,3 +49,5 @@ output_path = r"c:\\Users\Education\\Downloads\\ecommerce_dataset_updated.csv"
 df.to_csv(output_path, index=False)
 
 print(f"\n✅ Cleaned data saved at: {output_path}")
+
+
